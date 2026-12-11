@@ -3,7 +3,7 @@
 
 package:
   name: r-float
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 97ba6351707ac7f27be2d65435da77cae77c6d45da7259118d68d421be5372d1
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
